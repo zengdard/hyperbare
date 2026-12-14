@@ -25,3 +25,8 @@ Thumbs.db
 
 AGENTS.md
 .zcode/
+
+# Artefacts d outils locaux
+.mimosa/
+.video_agent/
+*.zip.bak-*
